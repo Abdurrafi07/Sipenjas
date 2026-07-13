@@ -63,6 +63,7 @@ class PegawaiEmailService
         );
 
         return [
+            'email' => $pegawai->email,
             'password' => $password,
         ];
     }
